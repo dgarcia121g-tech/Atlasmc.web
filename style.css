@@ -1,0 +1,197 @@
+/* BODY + FONDO */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+
+  /* Imagen de fondo con overlay oscuro */
+  background-image:
+    linear-gradient(rgba(5, 8, 22, 0.85), rgba(5, 8, 22, 0.85)),
+    url("fondo.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+.navbar a {
+  color: #FFD700;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HEADER */
+header {
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: 42px;
+  color: #FFD700;
+  text-shadow: 0 0 10px rgba(255,215,0,0.6);
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #f5e8a3;
+}
+
+/* BOTONES */
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+button, .btn {
+  padding: 12px 25px;
+  border-radius: 12px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button {
+  background: #FFD700;
+}
+
+.discord {
+  background: #5865F2;
+  color: white;
+}
+
+.tienda {
+  background: #facc15;
+  color: black;
+}
+
+/* MODALIDADES */
+.modalidades {
+  padding: 60px 20px;
+}
+
+.modalidades h2 {
+  color: #FFD700;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* CARD BASE */
+.card {
+  background: rgba(22, 27, 42, 0.95);
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+/* CARD MODALIDAD HORIZONTAL */
+.card.modalidad {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 340px;
+  padding: 20px;
+  text-align: left;
+}
+
+/* TEXTO */
+.card.modalidad .info h3 {
+  margin: 0 0 6px;
+  color: #FFD700;
+  font-size: 20px;
+}
+
+.card.modalidad .info p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* CABEZAS */
+.card.modalidad .head {
+  width: 72px;
+  height: 72px;
+  border-radius: 14px;
+  border: 2px solid #FFD700;
+  background-color: #000;
+  flex-shrink: 0;
+}
+
+/* FOOTER */
+footer {
+  background: rgba(5, 10, 25, 0.95);
+  padding: 40px 20px;
+}
+
+footer h3 {
+  color: #FFD700;
+  margin-bottom: 10px;
+}
+
+.footer-links,
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+
+.footer-links a {
+  color: #FFD700;
+  text-decoration: none;
+  font-weight: bold;
+}
+/* LOGO DEL SERVIDOR */
+.logo {
+  width: 130px;
+  max-width: 80%;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 12px rgba(255, 215, 0, 0.6));
+}
+/* DESCRIPCIÓN DEL SERVIDOR */
+.descripcion {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px;
+  background: rgba(22, 27, 42, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+.descripcion h2 {
+  color: #FFD700;
+  margin-bottom: 20px;
+  font-size: 28px;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+}
+
+.descripcion p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: #e0e0e0;
+}

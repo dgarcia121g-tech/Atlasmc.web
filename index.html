@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>AtlasMC Network</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar">
+      <a href="#">INICIO</a>
+      <a href="#">INFORMACIÓN</a>
+      <a href="#">TIENDA</a>
+    </nav>
+    <img src="logo.png" alt="Logo AtlasMC" class="logo">
+
+    <h1>⚜️ ATLASMC NETWORK ⚜️</h1>
+    <p class="subtitle">Tu aventura épica comienza aquí</p>
+
+    <div class="botones">
+      <button onclick="copiarIP()">COPIAR IP</button>
+      <a class="btn discord" href="https://discord.gg/TUINVITE" target="_blank">DISCORD</a>
+      <a class="btn tienda" href="#" target="_blank">TIENDA VIP</a>
+    </div>
+  </header>
+  <section class="descripcion">
+  <h2>⚔️ SOBRE ATLASMC ⚔️</h2>
+  <p>
+    <strong>AtlasMC Network</strong> es un servidor de Minecraft diseñado para ofrecer
+    una experiencia sólida, equilibrada y emocionante tanto para jugadores nuevos
+    como veteranos.  
+    Nuestro enfoque está en la estabilidad, el rendimiento y una comunidad sana.
+  </p>
+
+  <p>
+    Contamos con modalidades cuidadosamente trabajadas como
+    <strong>Survival</strong> y <strong>Anárquico</strong>, con la posibilidad de
+    expandirnos a <strong>MiniJuegos</strong> en el futuro.
+    Todo corre sobre infraestructura optimizada para Java y Bedrock.
+  </p>
+
+  <p>
+    Únete, progresa, compite y deja tu huella en un mundo donde
+    la aventura y la libertad se combinan.
+  </p>
+</section>
+
+  <!-- MODALIDADES -->
+  <section class="modalidades">
+    <h2>MODALIDADES</h2>
+
+    <div class="cards">
+
+      <div class="card modalidad">
+        <img src="heads/survival.png" alt="Survival" class="head">
+        <div class="info">
+          <h3>Survival</h3>
+          <p>La experiencia clásica de Minecraft. Construye, explora y sobrevive.</p>
+        </div>
+      </div>
+
+      <div class="card modalidad">
+        <img src="heads/anarquico.png" alt="Anárquico" class="head">
+        <div class="info">
+          <h3>Anárquico</h3>
+          <p>Modo sin reglas, PvP libre y caos total.</p>
+        </div>
+      </div>
+
+      <div class="card modalidad">
+        <img src="heads/minijuegos.png" alt="Mini Games" class="head">
+        <div class="info">
+          <h3>Mini Games</h3>
+          <p>Próximamente. Diversión rápida y competitiva.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>⚜️ ATLASMC NETWORK ⚜️</h3>
+    <p>© 2026 AtlasMC. Todos los derechos reservados.</p>
+
+
+
+
+  <script>
+    function copiarIP() {
+      navigator.clipboard.writeText("play.atlasmc.net");
+      alert("IP copiada: play.atlasmc.net");
+    }
+  </script>
+
+</body>
+</html>
